@@ -91,8 +91,4 @@ Hybrid infrastructure requires consistent monitoring practices across cloud and 
 
 By implementing structured hybrid cloud monitoring, businesses can improve operational visibility, support troubleshooting, and maintain better awareness of their distributed technology environments.
 
-## About
 
-Fullhouse Technologies LLC provides enterprise infrastructure monitoring, observability, and monitoring platform optimization services. The company helps organizations improve visibility across on-premises, cloud, and hybrid IT environments.
-
-Website: https://fhtechllc.com/
